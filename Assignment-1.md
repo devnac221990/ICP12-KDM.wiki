@@ -36,7 +36,8 @@
 ![Alt text](https://github.com/devnac221990/ICP12-KDM/blob/main/Screenshots/Assignment%201/7.%20generate%20text.JPG?raw=true)
 
 
-Analysis of the Data Execution:
+## Analysis of the Data Execution:
+
 ### 1) First, we import the libraries required to execute the RNN and LSTM model, also the tools required for preprocessing the text data.We download and load the data on which the model will be trained. The Github link is used to get the data and load it in the colab.
 ### 2) Then  we see the contents of the file and then in the next part pre-processing of the data is performed using NLTK libraries. 
 ### 3) The text is tokenized and the stop words, punctuations are removed.
