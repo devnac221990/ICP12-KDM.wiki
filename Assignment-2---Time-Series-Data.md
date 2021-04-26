@@ -1,4 +1,4 @@
-OM
+
 # a) ICP Tasks: 
 ## • For this ICP we used text data to train the model for text generation, however RNN (including LSTM) are well known for time series data.
 ## • Find a time-series data (for example a company’s stock report etc.) and create an RNN (or LSTM) to train on that data and  make predictions (for example predicting the stocks for that company). 
@@ -60,12 +60,12 @@ OM
 ### 7) After fitting the model and training it for 25 epochs we will use it for prediction.
 ### 8) The test data is prepared and reshaped.
 ### 9) Now we make predictions using the test data.
-###10) The results are visualized showing the plots for real stock price and predicted stock price. From the plots it can be observed there is a huge drop in the stock price in March 2020 due to covid-19 lockdown.
+### 10) The results are visualized showing the plots for the real stock price and predicted stock price. From the plots it can be observed there is a huge drop in the stock price in March 2020 due to covid-19 lockdown.
 
 
 ## Question 1c: This will be a supervised regression problem, so compare the model prediction with actual values and report on model performance (accuracy and other evaluation parameters). 
 
-## The results are visualized showing the plots for real stock price and predicted stock price. From the plots it can be observed there is a huge drop in the stock price in March 2020 due to covid-19 lockdown.  Visualization of the Accuracy of the model.
+## The results are visualized showing the plots for the real stock price and predicted stock price. From the plots it can be observed there is a huge drop in the stock price in March 2020 due to covid-19 lockdown.  Visualization of the Accuracy of the model.
 
 ![Alt text](https://github.com/devnac221990/ICP12-KDM/blob/main/Screenshots/Assignment%202a/9.%20Accuracy%20of%20the%20results.JPG?raw=true)
 
